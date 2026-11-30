@@ -1,0 +1,15 @@
+class Solution {
+public:
+    vector<int> getConcatenation(vector<int>& nums) {
+        int size = nums.size() * 2;
+        vector<int> ans(size);
+        int l = nums.size();
+        for(int i = 0; i < nums.size(); i++){
+            ans[i] = nums[i];
+            ans[l] = nums[i];
+            l++;
+        }
+
+        return ans;
+    }
+};
